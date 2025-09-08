@@ -1,1 +1,0 @@
-../../cnet/gamed/stocklib.h

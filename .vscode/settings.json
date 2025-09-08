@@ -67,5 +67,6 @@
         "pshopcancelgoods": "cpp",
         "pshopcancelgoods_re": "cpp",
         "groleinventory": "cpp"
-    }
+    },
+    "files.encoding": "gb2312"
 }

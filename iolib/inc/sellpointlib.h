@@ -1,1 +1,0 @@
-../../cnet/gamed/sellpointlib.h
